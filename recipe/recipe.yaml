@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2026.6.1"
+  version: "2026.11.1"
   python_min: '3.11'
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/s/sentle/sentle-${{ version }}.tar.gz
-    sha256: b27856d0e2b2f84d21e68a1c5d020a5db19a183e45f366210e7d2d65f1a11b14
+    sha256: 30ec92dea06cf6c81966ac2cb2e4da99ea82b80a4bd98cc46124b32442a36928
 
 build:
   script: ${{ PYTHON }} -m pip install .
@@ -26,12 +26,12 @@ requirements:
     - python >=${{ python_min }}
     - pystac-client >=0.7.7
     - pystac >=1.10.1
-    - rasterio >=1.3.10
+    - rasterio >=1.4.0
     - affine >=2.4.0
     - pandas >=2.2.2
     - numpy >=1.26.4
     - shapely >=2.0.4
-    - zarr >3
+    - zarr >=3.1.0
     - geopandas >=0.14.4
     - planetary-computer >=1.0
     - scipy >=1.13.0
