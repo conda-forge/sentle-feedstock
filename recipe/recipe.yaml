@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2026.11.1"
+  version: "2026.12.1"
   python_min: '3.11'
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/s/sentle/sentle-${{ version }}.tar.gz
-    sha256: 30ec92dea06cf6c81966ac2cb2e4da99ea82b80a4bd98cc46124b32442a36928
+    sha256: b9b8454fd2e17da8d5fc24120f4b8e9d5dfbbbc5998730f70935252ece9ab46a
 
 build:
   script: ${{ PYTHON }} -m pip install .
